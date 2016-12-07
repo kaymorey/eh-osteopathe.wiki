@@ -8,3 +8,7 @@ TODO List
 ***
 
 * Mini backoffice + remontée des articles en front
+
+***
+
+* Favicon
