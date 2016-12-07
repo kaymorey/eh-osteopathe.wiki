@@ -4,4 +4,5 @@ TODO List
 * Map "Votre praticien"
 * Optimiser l'image du header selon les résolutions (srcset)
 
+
 * Mini backoffice + remontée des articles en front
