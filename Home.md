@@ -3,5 +3,5 @@ TODO List
 * Modifier le header sur la page turque
 * Map "Votre praticien"
 * Optimiser l'image du header selon les résolutions (srcset)
-----
+___
 * Mini backoffice + remontée des articles en front
