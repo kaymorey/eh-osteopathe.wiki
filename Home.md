@@ -1,7 +1,7 @@
 TODO List
 - [x] Items selected dans le header
 - [x] Modifier le header sur la page turque
-- [ ] Map "Votre praticien"
+- [x] Map "Votre praticien"
 - [ ] Optimiser l'image du header selon les résolutions (srcset)
 - [x] Ajouter un title selon la page
 
