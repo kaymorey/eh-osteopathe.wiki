@@ -3,7 +3,7 @@ TODO List
 - [x] Modifier le header sur la page turque
 - [ ] Map "Votre praticien"
 - [ ] Optimiser l'image du header selon les résolutions (srcset)
-- [ ] Ajouter un title selon la page
+- [x] Ajouter un title selon la page
 
 ***
 
